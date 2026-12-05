@@ -1,0 +1,13 @@
+{
+  "_comment": "Public forecast points: Maine ASOS airport stations, so every forecast can be scored against official observations. Coordinates and elevations from https://api.weather.gov/stations/{id}, fetched 2026-12-05. Private points (e.g. a home) go in config/locations.private.json, which is gitignored.",
+  "stations": [
+    {"id": "KPWM", "name": "Portland",   "region": "south coast",       "lat": 43.64222, "lon": -70.30444, "elev_m": 21.9},
+    {"id": "KIZG", "name": "Fryeburg",   "region": "western foothills", "lat": 43.98917, "lon": -70.95028, "elev_m": 136.9},
+    {"id": "KAUG", "name": "Augusta",    "region": "interior",          "lat": 44.32056, "lon": -69.79722, "elev_m": 107.0},
+    {"id": "KRKD", "name": "Rockland",   "region": "midcoast",          "lat": 44.06667, "lon": -69.10000, "elev_m": 17.1},
+    {"id": "KBGR", "name": "Bangor",     "region": "interior",          "lat": 44.79722, "lon": -68.81861, "elev_m": 57.9},
+    {"id": "KBHB", "name": "Bar Harbor", "region": "downeast coast",    "lat": 44.45000, "lon": -68.36667, "elev_m": 25.0},
+    {"id": "KHUL", "name": "Houlton",    "region": "north",             "lat": 46.12306, "lon": -67.79194, "elev_m": 149.0},
+    {"id": "KCAR", "name": "Caribou",    "region": "north",             "lat": 46.86722, "lon": -68.01333, "elev_m": 191.1}
+  ]
+}

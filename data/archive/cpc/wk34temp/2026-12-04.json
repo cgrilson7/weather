@@ -1,0 +1,57 @@
+{
+ "source": "NOAA Climate Prediction Center",
+ "official": true,
+ "product": "wk34temp",
+ "description": "week 3-4 temperature",
+ "title": "Week 3-4 Temperature Outlook - Created: 12/04/2026 - Valid: 12/19/2026 - 01/01/2027",
+ "issued": "2026-12-04",
+ "valid_start": "2026-12-19",
+ "valid_end": "2027-01-01",
+ "fetched_at": "2026-12-05T22:09:36+00:00",
+ "url": "https://ftp.cpc.ncep.noaa.gov/GIS/us_tempprcpfcst/wk34temp_latest.kmz",
+ "dated_url": "https://ftp.cpc.ncep.noaa.gov/GIS/us_tempprcpfcst/wk34temp_20261204.kmz",
+ "sha256": "8e84bd51baf7b99537d07fdc40c106624b4eb5b831bad420f1369de6784b9a0c",
+ "note": "Category is the favoured tercile vs 1991-2020 normals; probability is CPC's chance of it. EC = equal chances.",
+ "stations": {
+  "KPWM": {
+   "category": "Above",
+   "probability": 70.0,
+   "label": ""
+  },
+  "KIZG": {
+   "category": "Above",
+   "probability": 70.0,
+   "label": ""
+  },
+  "KAUG": {
+   "category": "Above",
+   "probability": 70.0,
+   "label": ""
+  },
+  "KRKD": {
+   "category": "Above",
+   "probability": 70.0,
+   "label": ""
+  },
+  "KBGR": {
+   "category": "Above",
+   "probability": 70.0,
+   "label": ""
+  },
+  "KBHB": {
+   "category": "Above",
+   "probability": 70.0,
+   "label": ""
+  },
+  "KHUL": {
+   "category": "Above",
+   "probability": 70.0,
+   "label": ""
+  },
+  "KCAR": {
+   "category": "Above",
+   "probability": 70.0,
+   "label": ""
+  }
+ }
+}

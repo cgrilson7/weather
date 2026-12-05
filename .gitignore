@@ -1,0 +1,14 @@
+# Raw downloads: large, re-fetchable; the compact archive in data/archive/ is what gets committed
+data/raw/
+
+# Private forecast points and their output
+config/locations.private.json
+data/private/
+
+# Secrets
+.env
+*.key
+
+__pycache__/
+*.pyc
+.DS_Store

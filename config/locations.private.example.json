@@ -1,0 +1,6 @@
+{
+  "_comment": "Copy to config/locations.private.json (gitignored) for private forecast points. Their forecasts are archived under data/private/, which is also gitignored. No station id is needed; observations are skipped for these points.",
+  "stations": [
+    {"id": "home", "name": "Home", "region": "private", "lat": 44.0, "lon": -69.0}
+  ]
+}
