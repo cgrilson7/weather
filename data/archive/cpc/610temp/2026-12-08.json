@@ -1,0 +1,57 @@
+{
+ "source": "NOAA Climate Prediction Center",
+ "official": true,
+ "product": "610temp",
+ "description": "6-10 day temperature",
+ "title": "6-10 Day Temperature Outlook - Created: 12/08/2026 - Valid: 12/14/2026 - 12/18/2026",
+ "issued": "2026-12-08",
+ "valid_start": "2026-12-14",
+ "valid_end": "2026-12-18",
+ "fetched_at": "2026-12-08T20:24:46+00:00",
+ "url": "https://ftp.cpc.ncep.noaa.gov/GIS/us_tempprcpfcst/610temp_latest.kmz",
+ "dated_url": "https://ftp.cpc.ncep.noaa.gov/GIS/us_tempprcpfcst/610temp_20261208.kmz",
+ "sha256": "e1ccff65d4b47b863a0e83811c9c6fc0a7498e56775146b98e5177b0e19f0497",
+ "note": "Category is the favoured tercile vs 1991-2020 normals; probability is CPC's chance of it. EC = equal chances.",
+ "stations": {
+  "KPWM": {
+   "category": "Above",
+   "probability": 80.0,
+   "label": "80.0% Chance of Above Normal Temperature"
+  },
+  "KIZG": {
+   "category": "Above",
+   "probability": 80.0,
+   "label": "80.0% Chance of Above Normal Temperature"
+  },
+  "KAUG": {
+   "category": "Above",
+   "probability": 80.0,
+   "label": "80.0% Chance of Above Normal Temperature"
+  },
+  "KRKD": {
+   "category": "Above",
+   "probability": 80.0,
+   "label": "80.0% Chance of Above Normal Temperature"
+  },
+  "KBGR": {
+   "category": "Above",
+   "probability": 80.0,
+   "label": "80.0% Chance of Above Normal Temperature"
+  },
+  "KBHB": {
+   "category": "Above",
+   "probability": 80.0,
+   "label": "80.0% Chance of Above Normal Temperature"
+  },
+  "KHUL": {
+   "category": "Above",
+   "probability": 80.0,
+   "label": "80.0% Chance of Above Normal Temperature"
+  },
+  "KCAR": {
+   "category": "Above",
+   "probability": 80.0,
+   "label": "80.0% Chance of Above Normal Temperature"
+  }
+ }
+}

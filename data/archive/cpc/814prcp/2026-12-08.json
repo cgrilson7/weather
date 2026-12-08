@@ -1,0 +1,57 @@
+{
+ "source": "NOAA Climate Prediction Center",
+ "official": true,
+ "product": "814prcp",
+ "description": "8-14 day precipitation",
+ "title": "8-14 Day Precipitation Outlook - Created: 12/08/2026 - Valid: 12/16/2026 - 12/22/2026",
+ "issued": "2026-12-08",
+ "valid_start": "2026-12-16",
+ "valid_end": "2026-12-22",
+ "fetched_at": "2026-12-08T20:24:46+00:00",
+ "url": "https://ftp.cpc.ncep.noaa.gov/GIS/us_tempprcpfcst/814prcp_latest.kmz",
+ "dated_url": "https://ftp.cpc.ncep.noaa.gov/GIS/us_tempprcpfcst/814prcp_20261208.kmz",
+ "sha256": "e9e5bef9fb613a36649ca131f14088d23e515b3abb38e314543914d71ce6c8c2",
+ "note": "Category is the favoured tercile vs 1991-2020 normals; probability is CPC's chance of it. EC = equal chances.",
+ "stations": {
+  "KPWM": {
+   "category": "Above",
+   "probability": 33.0,
+   "label": "33.0% Chance of Above Normal Precipitation"
+  },
+  "KIZG": {
+   "category": "Above",
+   "probability": 33.0,
+   "label": "33.0% Chance of Above Normal Precipitation"
+  },
+  "KAUG": {
+   "category": "Above",
+   "probability": 33.0,
+   "label": "33.0% Chance of Above Normal Precipitation"
+  },
+  "KRKD": {
+   "category": "Above",
+   "probability": 33.0,
+   "label": "33.0% Chance of Above Normal Precipitation"
+  },
+  "KBGR": {
+   "category": "Above",
+   "probability": 33.0,
+   "label": "33.0% Chance of Above Normal Precipitation"
+  },
+  "KBHB": {
+   "category": "Above",
+   "probability": 33.0,
+   "label": "33.0% Chance of Above Normal Precipitation"
+  },
+  "KHUL": {
+   "category": "Above",
+   "probability": 33.0,
+   "label": "33.0% Chance of Above Normal Precipitation"
+  },
+  "KCAR": {
+   "category": "Above",
+   "probability": 33.0,
+   "label": "33.0% Chance of Above Normal Precipitation"
+  }
+ }
+}
