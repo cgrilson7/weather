@@ -1,0 +1,57 @@
+{
+ "source": "NOAA Climate Prediction Center",
+ "official": true,
+ "product": "610prcp",
+ "description": "6-10 day precipitation",
+ "title": "6-10 Day Precipitation Outlook - Created: 12/11/2026 - Valid: 12/17/2026 - 12/21/2026",
+ "issued": "2026-12-11",
+ "valid_start": "2026-12-17",
+ "valid_end": "2026-12-21",
+ "fetched_at": "2026-12-12T00:50:10+00:00",
+ "url": "https://ftp.cpc.ncep.noaa.gov/GIS/us_tempprcpfcst/610prcp_latest.kmz",
+ "dated_url": "https://ftp.cpc.ncep.noaa.gov/GIS/us_tempprcpfcst/610prcp_20261211.kmz",
+ "sha256": "a77bb4797b7864bb036f52de50bbb1da26af4f90977220248faa8ddcabcd5a7b",
+ "note": "Category is the favoured tercile vs 1991-2020 normals; probability is CPC's chance of it. EC = equal chances.",
+ "stations": {
+  "KPWM": {
+   "category": "Normal",
+   "probability": 36.0,
+   "label": "36.0% Chance of Near Normal Precipitation"
+  },
+  "KIZG": {
+   "category": "Normal",
+   "probability": 36.0,
+   "label": "36.0% Chance of Near Normal Precipitation"
+  },
+  "KAUG": {
+   "category": "Normal",
+   "probability": 36.0,
+   "label": "36.0% Chance of Near Normal Precipitation"
+  },
+  "KRKD": {
+   "category": "Normal",
+   "probability": 36.0,
+   "label": "36.0% Chance of Near Normal Precipitation"
+  },
+  "KBGR": {
+   "category": "Normal",
+   "probability": 36.0,
+   "label": "36.0% Chance of Near Normal Precipitation"
+  },
+  "KBHB": {
+   "category": "Normal",
+   "probability": 36.0,
+   "label": "36.0% Chance of Near Normal Precipitation"
+  },
+  "KHUL": {
+   "category": "Normal",
+   "probability": 36.0,
+   "label": "36.0% Chance of Near Normal Precipitation"
+  },
+  "KCAR": {
+   "category": "Normal",
+   "probability": 36.0,
+   "label": "36.0% Chance of Near Normal Precipitation"
+  }
+ }
+}
