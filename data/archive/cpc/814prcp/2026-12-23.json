@@ -1,0 +1,57 @@
+{
+ "source": "NOAA Climate Prediction Center",
+ "official": true,
+ "product": "814prcp",
+ "description": "8-14 day precipitation",
+ "title": "8-14 Day Precipitation Outlook - Created: 12/23/2026 - Valid: 12/31/2026 - 01/06/2027",
+ "issued": "2026-12-23",
+ "valid_start": "2026-12-31",
+ "valid_end": "2027-01-06",
+ "fetched_at": "2026-12-23T20:23:59+00:00",
+ "url": "https://ftp.cpc.ncep.noaa.gov/GIS/us_tempprcpfcst/814prcp_latest.kmz",
+ "dated_url": "https://ftp.cpc.ncep.noaa.gov/GIS/us_tempprcpfcst/814prcp_20261223.kmz",
+ "sha256": "f6f21dacda5ae1807221133521a7194c25fc4dc72e6888e173f8fb8cb1ceaeea",
+ "note": "Category is the favoured tercile vs 1991-2020 normals; probability is CPC's chance of it. EC = equal chances.",
+ "stations": {
+  "KPWM": {
+   "category": "Normal",
+   "probability": 36.0,
+   "label": "36.0% Chance of Near Normal Precipitation"
+  },
+  "KIZG": {
+   "category": "Normal",
+   "probability": 36.0,
+   "label": "36.0% Chance of Near Normal Precipitation"
+  },
+  "KAUG": {
+   "category": "Normal",
+   "probability": 36.0,
+   "label": "36.0% Chance of Near Normal Precipitation"
+  },
+  "KRKD": {
+   "category": "Normal",
+   "probability": 36.0,
+   "label": "36.0% Chance of Near Normal Precipitation"
+  },
+  "KBGR": {
+   "category": "Below",
+   "probability": 33.0,
+   "label": "33.0% Chance of Below Normal Precipitation"
+  },
+  "KBHB": {
+   "category": "Below",
+   "probability": 33.0,
+   "label": "33.0% Chance of Below Normal Precipitation"
+  },
+  "KHUL": {
+   "category": "Below",
+   "probability": 33.0,
+   "label": "33.0% Chance of Below Normal Precipitation"
+  },
+  "KCAR": {
+   "category": "Below",
+   "probability": 33.0,
+   "label": "33.0% Chance of Below Normal Precipitation"
+  }
+ }
+}
