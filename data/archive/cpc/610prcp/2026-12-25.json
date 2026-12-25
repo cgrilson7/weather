@@ -1,0 +1,57 @@
+{
+ "source": "NOAA Climate Prediction Center",
+ "official": true,
+ "product": "610prcp",
+ "description": "6-10 day precipitation",
+ "title": "6-10 Day Precipitation Outlook - Created: 12/25/2026 - Valid: 12/31/2026 - 01/04/2027",
+ "issued": "2026-12-25",
+ "valid_start": "2026-12-31",
+ "valid_end": "2027-01-04",
+ "fetched_at": "2026-12-25T20:23:38+00:00",
+ "url": "https://ftp.cpc.ncep.noaa.gov/GIS/us_tempprcpfcst/610prcp_latest.kmz",
+ "dated_url": "https://ftp.cpc.ncep.noaa.gov/GIS/us_tempprcpfcst/610prcp_20261225.kmz",
+ "sha256": "100c0fba1860c39b9b066956b1cda073947fc6276c96ca3af10c81725f8c5e8a",
+ "note": "Category is the favoured tercile vs 1991-2020 normals; probability is CPC's chance of it. EC = equal chances.",
+ "stations": {
+  "KPWM": {
+   "category": "Below",
+   "probability": 40.0,
+   "label": "40.0% Chance of Below Normal Precipitation"
+  },
+  "KIZG": {
+   "category": "Below",
+   "probability": 40.0,
+   "label": "40.0% Chance of Below Normal Precipitation"
+  },
+  "KAUG": {
+   "category": "Below",
+   "probability": 40.0,
+   "label": "40.0% Chance of Below Normal Precipitation"
+  },
+  "KRKD": {
+   "category": "Below",
+   "probability": 40.0,
+   "label": "40.0% Chance of Below Normal Precipitation"
+  },
+  "KBGR": {
+   "category": "Below",
+   "probability": 40.0,
+   "label": "40.0% Chance of Below Normal Precipitation"
+  },
+  "KBHB": {
+   "category": "Below",
+   "probability": 40.0,
+   "label": "40.0% Chance of Below Normal Precipitation"
+  },
+  "KHUL": {
+   "category": "Below",
+   "probability": 40.0,
+   "label": "40.0% Chance of Below Normal Precipitation"
+  },
+  "KCAR": {
+   "category": "Below",
+   "probability": 40.0,
+   "label": "40.0% Chance of Below Normal Precipitation"
+  }
+ }
+}

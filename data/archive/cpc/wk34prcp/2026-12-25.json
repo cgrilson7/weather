@@ -1,0 +1,57 @@
+{
+ "source": "NOAA Climate Prediction Center",
+ "official": true,
+ "product": "wk34prcp",
+ "description": "week 3-4 precipitation",
+ "title": "Week 3-4 Precipitation Outlook - Created: 12/25/2026 - Valid: 01/09/2027 - 01/22/2027",
+ "issued": "2026-12-25",
+ "valid_start": "2027-01-09",
+ "valid_end": "2027-01-22",
+ "fetched_at": "2026-12-25T20:23:38+00:00",
+ "url": "https://ftp.cpc.ncep.noaa.gov/GIS/us_tempprcpfcst/wk34prcp_latest.kmz",
+ "dated_url": "https://ftp.cpc.ncep.noaa.gov/GIS/us_tempprcpfcst/wk34prcp_20261225.kmz",
+ "sha256": "726d7779d28163e5050f8f6b845ffa21a54a1147e022dbdb26b95c841b4990f0",
+ "note": "Category is the favoured tercile vs 1991-2020 normals; probability is CPC's chance of it. EC = equal chances.",
+ "stations": {
+  "KPWM": {
+   "category": "Above",
+   "probability": 33.0,
+   "label": "33.0% Chance of Above Normal Precipitation"
+  },
+  "KIZG": {
+   "category": "Above",
+   "probability": 33.0,
+   "label": "33.0% Chance of Above Normal Precipitation"
+  },
+  "KAUG": {
+   "category": "Above",
+   "probability": 33.0,
+   "label": "33.0% Chance of Above Normal Precipitation"
+  },
+  "KRKD": {
+   "category": "Above",
+   "probability": 33.0,
+   "label": "33.0% Chance of Above Normal Precipitation"
+  },
+  "KBGR": {
+   "category": "Above",
+   "probability": 33.0,
+   "label": "33.0% Chance of Above Normal Precipitation"
+  },
+  "KBHB": {
+   "category": "Above",
+   "probability": 33.0,
+   "label": "33.0% Chance of Above Normal Precipitation"
+  },
+  "KHUL": {
+   "category": "EC",
+   "probability": 33.0,
+   "label": "33.0% Chance of EC Normal Precipitation"
+  },
+  "KCAR": {
+   "category": "EC",
+   "probability": 33.0,
+   "label": "33.0% Chance of EC Normal Precipitation"
+  }
+ }
+}
